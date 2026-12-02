@@ -1,4 +1,4 @@
-# Agentic GIS
+# Thoughts of LLM
 
 **A natural-language geospatial analysis agent that plans, retrieves context, writes code, runs it safely, and fixes its own mistakes.**
 
@@ -159,6 +159,4 @@ streamlit run app.py
 
 ---
 
-## License
 
-Add your license here (e.g. MIT).
